@@ -63,7 +63,7 @@ def save_report(student_name, report):
     safe_name = student_name.replace(" ", "_")
 
     # Generate report filename
-    # Marvellous_AI_Agent added in filename
+    # SmartHire_AI_Agent added in filename
     filename = (
         f"reports/"
         f"SmartHire_AI_Agent_"

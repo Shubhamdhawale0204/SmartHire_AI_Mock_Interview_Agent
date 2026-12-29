@@ -1,7 +1,7 @@
 
 """
 ============================================================
-Marvellous SmartHire AI Agent
+SmartHire AI Agent
 ============================================================
 Author : Shubham Sachin Dhawale
 Date : 29/10/2026
